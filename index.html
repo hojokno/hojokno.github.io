@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hadzo Djozic's technical portfolio: cybersecurity, networking, systems administration, software, and databases.">
+  <title>Hadzo Djozic | Technical Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101820;
+      --panel: #19252f;
+      --text: #eef3f7;
+      --muted: #b5c3cf;
+      --accent: #7de2ce;
+      --border: #344550;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:hover { color: white; }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 5px;
+    }
+
+    .wrap { width: min(1100px, 90%); margin: auto; }
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -100px;
+      padding: 10px;
+      background: var(--bg);
+    }
+    .skip:focus { top: 10px; z-index: 10; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      color: var(--text);
+      font-size: 1.15rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    nav { display: flex; gap: 24px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; }
+
+    .hero { padding: 95px 0 85px; }
+    .eyebrow {
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: bold;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5.4rem);
+      line-height: 1.08;
+      letter-spacing: -.045em;
+      margin: 18px 0 25px;
+    }
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      letter-spacing: -.025em;
+      margin: 10px 0 20px;
+    }
+    h3 { line-height: 1.3; margin-top: 0; }
+    p { margin-top: 0; }
+    .intro { max-width: 730px; color: var(--muted); font-size: 1.15rem; }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+    .button {
+      display: inline-block;
+      padding: 11px 20px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .button.primary { background: var(--accent); color: #101820; border-color: var(--accent); }
+    .button:hover { border-color: var(--accent); }
+    section { padding: 65px 0; border-top: 1px solid var(--border); }
+    .section-intro { color: var(--muted); max-width: 720px; }
+
+    .featured {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: clamp(24px, 5vw, 45px);
+      margin-top: 30px;
+    }
+    .featured h3 { font-size: 1.8rem; margin-bottom: 14px; }
+    .tags { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+    .tag {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 3px 10px;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    details { margin-top: 25px; }
+    summary { cursor: pointer; color: var(--accent); font-weight: bold; }
+    details p { margin-top: 18px; }
+    details li { margin-bottom: 10px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+    .card {
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+    .card p { color: var(--muted); font-size: .95rem; }
+    .number { display: block; color: var(--accent); font-size: .8rem; margin-bottom: 20px; }
+    .status { color: var(--muted); font-size: .78rem; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 45px;
+    }
+    .about-copy { color: var(--muted); }
+    .contact { max-width: 720px; }
+    footer {
+      padding: 25px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    @media (max-width: 850px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 580px) {
+      .hero { padding: 60px 0; }
+      .grid, .about-grid { grid-template-columns: 1fr; }
+      .about-grid { gap: 10px; }
+      nav { gap: 18px; font-size: .9rem; }
+      section { padding: 45px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#">Hadzo Djozic<span style="color:var(--accent)">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <p class="eyebrow">Cybersecurity · Networks · Systems</p>
+      <h1>Curiosity.<br>Practice.<br>Progress.</h1>
+      <p class="intro">
+        I'm Hadzo Djozic, a Georgia Gwinnett College student building
+        hands-on experience in cybersecurity and IT. I enjoy understanding
+        how systems work, solving technical problems, and turning what
+        I learn into practical projects.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Explore my work</a>
+        <a class="button" href="https://github.com/hojokno">View GitHub</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <div class="wrap">
+        <p class="eyebrow">Featured work</p>
+        <h2>Learning through building.</h2>
+        <p class="section-intro">
+          A growing collection of academic and personal projects,
+          with a focus on the decisions, troubleshooting, and lessons
+          behind the finished work.
+        </p>
+
+        <article class="featured">
+          <p class="eyebrow">Team capstone project</p>
+          <h3>PiGuard</h3>
+          <p>
+            A Raspberry Pi-based USB malware scanning project that
+            brings together scanning, automated report transfer,
+            centralized storage, and a dashboard.
+          </p>
+          <div class="tags" aria-label="Project technologies">
+            <span class="tag">Raspberry Pi</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Automation</span>
+          </div>
+
+          <details>
+            <summary>Read the project overview</summary>
+            <p>
+              PiGuard separates USB scanning from report storage.
+              The scanner produces JSON reports, which are transferred
+              to a dedicated NAS and imported into a SQLite database.
+            </p>
+            <p><strong>My focus: NAS, database, and system integration.</strong></p>
+            <ul>
+              <li>
+                Configuring network storage with OpenMediaVault
+                and SMB shares.
+              </li>
+              <li>
+                Automating report validation, transfer, and database
+                imports with Python and systemd timers.
+              </li>
+              <li>
+                Using SHA-256 report hashes to help prevent duplicate
+                database entries.
+              </li>
+              <li>
+                Forwarding security logs to a separate Linux system
+                using certificate-authenticated TLS.
+              </li>
+            </ul>
+            <p>
+              This was a team project. Malware scanning and interface
+              development were shared across separate team roles.
+              A detailed case study with diagrams and screenshots
+              is being prepared.
+            </p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="subjects">
+      <div class="wrap">
+        <p class="eyebrow">Areas of exploration</p>
+        <h2>Explore by subject.</h2>
+        <p class="section-intro">
+          These areas will organize the portfolio as I select and
+          document my work. Individual lab write-ups are being prepared.
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <span class="number">01 / SECURITY</span>
+            <h3>Cybersecurity</h3>
+            <p>
+              Ethical hacking, internet security, and information
+              security, with an emphasis on authorized lab testing
+              and understanding defenses.
+            </p>
+            <span class="status">Case studies in preparation</span>
+          </article>
+
+          <article class="card">
+            <span class="number">02 / CONNECTIVITY</span>
+            <h3>Networking</h3>
+            <p>
+              Routing, switching, VLANs, firewall configuration,
+              traffic analysis, and connectivity troubleshooting.
+            </p>
+            <span class="status">Case studies in preparation</span>
+          </article>
+
+          <article class="card">
+            <span class="number">03 / INFRASTRUCTURE</span>
+            <h3>Systems Administration</h3>
+            <p>
+              Windows and Linux administration, user management,
+              services, virtualization, backups, and automation.
+            </p>
+            <span class="status">Case studies in preparation</span>
+          </article>
+
+          <article class="card">
+            <span class="number">04 / DEVELOPMENT</span>
+            <h3>Programming</h3>
+            <p>
+              Class projects, personal programs, and scripts
+              that explore ideas or simplify repetitive tasks.
+            </p>
+            <span class="status">Case studies in preparation</span>
+          </article>
+
+          <article class="card">
+            <span class="number">05 / DATA</span>
+            <h3>Databases</h3>
+            <p>
+              Database design, SQL, data integrity, and the role
+              of structured data in practical applications.
+            </p>
+            <span class="status">Case studies in preparation</span>
+          </article>
+
+          <article class="card">
+            <span class="number">06 / ORGANIZATION</span>
+            <h3>Business &amp; Leadership</h3>
+            <p>
+              Business analysis, project planning, teamwork,
+              and management coursework connecting technology
+              with organizational needs.
+            </p>
+            <span class="status">Case studies in preparation</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>Always learning.<br>Always building.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I'm studying Information Systems and Cybersecurity at
+            Georgia Gwinnett College, with interests spanning security,
+            networking, and systems administration.
+          </p>
+          <p>
+            My ambition is to grow into an IT professional who can
+            understand a system, troubleshoot it methodically, and
+            explain technical decisions clearly.
+          </p>
+          <p>
+            This portfolio documents that progress through selected
+            projects, practical labs, and honest reflections on what
+            I learned along the way.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <p class="eyebrow">Connect</p>
+        <h2>Let's talk technology.</h2>
+        <p class="section-intro">
+          Interested in my work or want to discuss a project?
+          You can find my public profile and repositories on GitHub.
+        </p>
+        <a class="button" href="https://github.com/hojokno">
+          Find me on GitHub
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © 2026 Hadzo Djozic · Built with HTML and CSS.
+    </div>
+  </footer>
+</body>
+</html>
