@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hadzo Djozic's technical portfolio: cybersecurity, networking, systems administration, software, and databases.">
+  <meta name="description"
+    content="Hadzo Djozic's technical portfolio: cybersecurity, networking, systems administration, software, and databases.">
   <title>Hadzo Djozic | Technical Portfolio</title>
   <style>
     :root {
@@ -16,8 +18,15 @@
       --border: #344550;
     }
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
     body {
       margin: 0;
       background: var(--bg);
@@ -26,14 +35,26 @@
       line-height: 1.7;
     }
 
-    a { color: var(--accent); text-underline-offset: 4px; }
-    a:hover { color: white; }
-    a:focus-visible, summary:focus-visible {
+    a {
+      color: var(--accent);
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: white;
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
       outline: 3px solid var(--accent);
       outline-offset: 5px;
     }
 
-    .wrap { width: min(1100px, 90%); margin: auto; }
+    .wrap {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
     .skip {
       position: absolute;
       left: 12px;
@@ -41,12 +62,17 @@
       padding: 10px;
       background: var(--bg);
     }
-    .skip:focus { top: 10px; z-index: 10; }
+
+    .skip:focus {
+      top: 10px;
+      z-index: 10;
+    }
 
     header {
       border-bottom: 1px solid var(--border);
       background: var(--bg);
     }
+
     .header-inner {
       display: flex;
       align-items: center;
@@ -55,16 +81,29 @@
       padding: 22px 0;
       flex-wrap: wrap;
     }
+
     .brand {
       color: var(--text);
       font-size: 1.15rem;
       font-weight: bold;
       text-decoration: none;
     }
-    nav { display: flex; gap: 24px; flex-wrap: wrap; }
-    nav a { color: var(--muted); text-decoration: none; }
 
-    .hero { padding: 95px 0 85px; }
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 95px 0 85px;
+    }
+
     .eyebrow {
       color: var(--accent);
       font-size: .8rem;
@@ -72,22 +111,43 @@
       letter-spacing: .15em;
       text-transform: uppercase;
     }
+
     h1 {
       font-size: clamp(2.8rem, 7vw, 5.4rem);
       line-height: 1.08;
       letter-spacing: -.045em;
       margin: 18px 0 25px;
     }
+
     h2 {
       font-size: clamp(1.8rem, 4vw, 2.5rem);
       line-height: 1.2;
       letter-spacing: -.025em;
       margin: 10px 0 20px;
     }
-    h3 { line-height: 1.3; margin-top: 0; }
-    p { margin-top: 0; }
-    .intro { max-width: 730px; color: var(--muted); font-size: 1.15rem; }
-    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+
+    h3 {
+      line-height: 1.3;
+      margin-top: 0;
+    }
+
+    p {
+      margin-top: 0;
+    }
+
+    .intro {
+      max-width: 730px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
     .button {
       display: inline-block;
       padding: 11px 20px;
@@ -97,10 +157,26 @@
       text-decoration: none;
       font-weight: bold;
     }
-    .button.primary { background: var(--accent); color: #101820; border-color: var(--accent); }
-    .button:hover { border-color: var(--accent); }
-    section { padding: 65px 0; border-top: 1px solid var(--border); }
-    .section-intro { color: var(--muted); max-width: 720px; }
+
+    .button.primary {
+      background: var(--accent);
+      color: #101820;
+      border-color: var(--accent);
+    }
+
+    .button:hover {
+      border-color: var(--accent);
+    }
+
+    section {
+      padding: 65px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 720px;
+    }
 
     .featured {
       background: var(--panel);
@@ -109,8 +185,19 @@
       padding: clamp(24px, 5vw, 45px);
       margin-top: 30px;
     }
-    .featured h3 { font-size: 1.8rem; margin-bottom: 14px; }
-    .tags { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+
+    .featured h3 {
+      font-size: 1.8rem;
+      margin-bottom: 14px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
     .tag {
       border: 1px solid var(--border);
       border-radius: 4px;
@@ -118,10 +205,24 @@
       font-size: .8rem;
       color: var(--muted);
     }
-    details { margin-top: 25px; }
-    summary { cursor: pointer; color: var(--accent); font-weight: bold; }
-    details p { margin-top: 18px; }
-    details li { margin-bottom: 10px; }
+
+    details {
+      margin-top: 25px;
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    details p {
+      margin-top: 18px;
+    }
+
+    details li {
+      margin-bottom: 10px;
+    }
 
     .grid {
       display: grid;
@@ -129,23 +230,45 @@
       gap: 18px;
       margin-top: 30px;
     }
+
     .card {
       padding: 26px;
       border: 1px solid var(--border);
       border-radius: 8px;
       background: var(--panel);
     }
-    .card p { color: var(--muted); font-size: .95rem; }
-    .number { display: block; color: var(--accent); font-size: .8rem; margin-bottom: 20px; }
-    .status { color: var(--muted); font-size: .78rem; }
+
+    .card p {
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .number {
+      display: block;
+      color: var(--accent);
+      font-size: .8rem;
+      margin-bottom: 20px;
+    }
+
+    .status {
+      color: var(--muted);
+      font-size: .78rem;
+    }
 
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 2fr;
       gap: 45px;
     }
-    .about-copy { color: var(--muted); }
-    .contact { max-width: 720px; }
+
+    .about-copy {
+      color: var(--muted);
+    }
+
+    .contact {
+      max-width: 720px;
+    }
+
     footer {
       padding: 25px 0;
       border-top: 1px solid var(--border);
@@ -154,20 +277,105 @@
     }
 
     @media (max-width: 850px) {
-      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
+
     @media (max-width: 580px) {
-      .hero { padding: 60px 0; }
-      .grid, .about-grid { grid-template-columns: 1fr; }
-      .about-grid { gap: 10px; }
-      nav { gap: 18px; font-size: .9rem; }
-      section { padding: 45px 0; }
+      .hero {
+        padding: 60px 0;
+      }
+
+      .grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-grid {
+        gap: 10px;
+      }
+
+      nav {
+        gap: 18px;
+        font-size: .9rem;
+      }
+
+      section {
+        padding: 45px 0;
+      }
     }
+
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* Professional profiles panel */
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: 60px;
+      align-items: center;
+    }
+
+    .profile-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .profile-panel h2 {
+      font-size: 1.4rem;
+      margin: 0 0 20px;
+    }
+
+    .profile-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .profile-link:last-child {
+      border-bottom: none;
+    }
+
+    .profile-link:hover {
+      background: var(--bg);
+      color: var(--accent);
+    }
+
+    .profile-link strong {
+      display: block;
+    }
+
+    .profile-link small {
+      display: block;
+      color: var(--muted);
+    }
+
+    .profile-arrow {
+      color: var(--accent);
+    }
+
+    @media (max-width: 850px) {
+      .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
     }
   </style>
 </head>
+
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
@@ -184,19 +392,69 @@
   </header>
 
   <main id="main">
-    <div class="wrap hero">
-      <p class="eyebrow">Cybersecurity · Networks · Systems</p>
-      <h1>Curiosity.<br>Practice.<br>Progress.</h1>
-      <p class="intro">
-        I'm Hadzo Djozic, a Georgia Gwinnett College student building
-        hands-on experience in cybersecurity and IT. I enjoy understanding
-        how systems work, solving technical problems, and turning what
-        I learn into practical projects.
-      </p>
-      <div class="actions">
-        <a class="button primary" href="#projects">Explore my work</a>
-        <a class="button" href="https://github.com/hojokno">View GitHub</a>
+    <div class="wrap hero hero-layout">
+
+      <div class="hero-content">
+        <p class="eyebrow">Cybersecurity · Networks · Systems</p>
+
+        <h1>Curiosity.<br>Practice.<br>Progress.</h1>
+
+        <p class="intro">
+          I'm Hadzo Djozic, an Information Systems and Cybersecurity
+          student at Georgia Gwinnett College, with hands-on experience
+          in IT support, networking, system administration, and
+          cybersecurity.
+        </p>
+
+        <p>
+          <strong>Expected Graduation:</strong> Spring 2027
+        </p>
+
+        <div class="actions">
+          <a class="button primary" href="#projects">
+            Explore my work
+          </a>
+        </div>
       </div>
+
+      <aside class="profile-panel">
+        <h2>Professional Profiles</h2>
+
+        <a class="profile-link" href="https://www.linkedin.com/in/hadzo-djozic-5613b6313" target="_blank"
+          rel="noopener noreferrer">
+          <div>
+            <strong>LinkedIn</strong>
+            <small>Professional experience and qualifications</small>
+          </div>
+          <span class="profile-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="profile-link" href="https://github.com/hojokno" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>GitHub</strong>
+            <small>Technical projects and source code</small>
+          </div>
+          <span class="profile-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="profile-link" href="https://app.joinhandshake.com/profiles/hxgdvx" target="_blank"
+          rel="noopener noreferrer">
+          <div>
+            <strong>Handshake</strong>
+            <small>Career and academic profile</small>
+          </div>
+          <span class="profile-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="profile-link" href="mailto:hadzod@outlook.com">
+          <div>
+            <strong>Email</strong>
+            <small>hadzod@outlook.com</small>
+          </div>
+          <span class="profile-arrow" aria-hidden="true">↗</span>
+        </a>
+      </aside>
+
     </div>
 
     <section id="projects">
@@ -384,4 +642,5 @@
     </div>
   </footer>
 </body>
+
 </html>
